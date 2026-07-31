@@ -18,7 +18,7 @@ fseek(header, HEADER_LEN, SEEK_SET);
 for(int64_t t = song_info -> start; t < song_info -> end; t++){
 /*bytebeat goes here lol*/
 uint8_t u =
-t
+(0x5111F111-!!(t>>19)*57344>>t/4096&1?t*(32>>t/128)&128:0)
 ;fwrite(&u, 1, 1, header);
 }
 puts("Bytebeat compiled successfully!");

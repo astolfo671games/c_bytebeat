@@ -4,7 +4,7 @@ clear
 cd src
 
 # load bytebeat
-./getbb.py
+python3 getbb.py
 
 # complile code
 gcc -std=c2x -o t thing.c func.c func.h 2> ../errordata.txt
@@ -23,7 +23,7 @@ else
 fi
 
 # delete temporary files
-rm t && rm b && rm ../errordata.txt
+rm t && rm b && rm ../errordata.txt && rm thing.c
 cd ..
 read -p ""
 clear

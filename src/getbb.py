@@ -1,5 +1,3 @@
-#!/bin/python3
-
 CODE1: str = "uint8_t u =\n"
 
 from typing import TextIO
@@ -7,7 +5,7 @@ from typing import TextIO
 # import bytebeat code into thing.c
 def getbb():
     bytebeat: str = open("../in.txt").read()
-    f_r: TextIO = open("thing.c", "rt")
+    f_r: TextIO = open("thingy.c", "rt")
     lines: list[str] = f_r.readlines()
     final_lines: list[str] = []
 

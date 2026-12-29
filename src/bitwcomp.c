@@ -20,7 +20,7 @@ fseek(header2, HEADER_LEN, SEEK_SET);
 ByteData b[MAX_BUF];
 uint32_t i = 0, r;
 
-for(uint32_t t = 0; t < data[LENGTH]; t++){
+for(uint32_t t = 0; t < data[END]; t++){
 	uint8_t u, v[sizeof(uint32_t)];
 	r = fread(&u, 1, sizeof(uint8_t), header);
 	r = fread(v, 1, sizeof(uint32_t), header2);

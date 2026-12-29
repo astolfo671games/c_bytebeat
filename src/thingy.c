@@ -15,7 +15,7 @@ fseek(header, SR_OFFSET, SEEK_SET);
 fwrite(&song_info -> srate, sizeof(int32_t), 2, header);
 fseek(header, HEADER_LEN, SEEK_SET);
 
-for(int64_t t = song_info -> start; t < song_info -> end; t++){
+for(int64_t t = song_info -> start; t < song_info -> end + song_info -> start; t++){
 /*bytebeat goes here lol*/
 uint8_t u =
 t
